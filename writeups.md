@@ -1,5 +1,9 @@
 # Shaastra CTF — Concise Submission Writeups
 
+**Team Name:** SOLO  
+**Lead:** Dilip Sahu  
+**Email:** DILIPSAHUOP@gmail.com  
+
 ---
 
 ## 1. `osint/Git World` (20 pts)
